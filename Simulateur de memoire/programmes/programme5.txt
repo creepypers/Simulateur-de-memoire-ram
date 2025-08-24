@@ -1,0 +1,7 @@
+8048 
+mov rax, 10
+imul rax, 20
+mov rbx, 40
+xor rdx, rdx
+idiv rbx
+mov rdx, rax

@@ -1,0 +1,4 @@
+512
+mov ax, bx
+add ax, 4
+sub cx, ax

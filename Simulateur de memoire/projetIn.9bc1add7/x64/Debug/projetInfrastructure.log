@@ -1,0 +1,3 @@
+﻿  Assembling Source.asm...
+legacy_stdio_wide_specifiers.lib(legacy_stdio_wide_specifiers.obj) : warning LNK4210: la section .CRT existe ; il se peut qu'il y ait des terminateurs ou des initialiseurs static non gérés
+  projetInfrastructure.vcxproj -> C:\Users\Administrateur\Desktop\projetInfrastructuretest\x64\Debug\projetInfrastructure.exe

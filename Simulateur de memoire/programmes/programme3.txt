@@ -1,0 +1,9 @@
+2048
+mov si, 0
+mov cx, 10
+loop_start:
+mov ax, [si]
+add ax, 5
+mov [si], ax
+add si, 2
+loop loop_start

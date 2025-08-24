@@ -1,0 +1,10 @@
+4096
+mov ax, 1
+mov bx, 1
+mov cx, 10
+fibonacci:
+mov dx, ax
+add ax, bx
+mov bx, dx
+dec cx
+jnz fibonacci

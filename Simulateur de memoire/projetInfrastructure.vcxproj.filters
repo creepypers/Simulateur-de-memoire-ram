@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <MASM Include="Source.asm" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="programmes">
+      <UniqueIdentifier>{4ba9a063-c33d-47a5-8d5e-944457fa078a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="programme1.txt">
+      <Filter>programmes</Filter>
+    </Text>
+    <Text Include="programme2.txt">
+      <Filter>programmes</Filter>
+    </Text>
+    <Text Include="programme3.txt">
+      <Filter>programmes</Filter>
+    </Text>
+    <Text Include="programme4.txt">
+      <Filter>programmes</Filter>
+    </Text>
+    <Text Include="programme5.txt">
+      <Filter>programmes</Filter>
+    </Text>
+  </ItemGroup>
+</Project>
