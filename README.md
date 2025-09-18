@@ -1,3 +1,6 @@
+![GitHub repo size](https://img.shields.io/github/repo-size/creepypers/Simulateur-de-memoire-ram)
+![GitHub stars](https://img.shields.io/github/stars/creepypers/Simulateur-de-memoire-ram?style=social)
+![GitHub license](https://img.shields.io/badge/license-Educational-blue)
 # 🖥️ Simulateur de Gestion Mémoire
 
 ## 📋 Description
